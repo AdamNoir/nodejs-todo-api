@@ -1,0 +1,33 @@
+{
+  "name": "todo-restapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch --clear-screen src/app.ts",
+    "build": "rimraf ./dist && tsc",
+    "start": "npm run build && node dist/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@prisma/prisma7": "^7.10.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "rimraf": "^6.1.5",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@types/pg": "^8.23.1",
+    "dotenv": "^18.0.10",
+    "env-var": "^8.0.0",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
